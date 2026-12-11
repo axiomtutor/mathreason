@@ -1,1 +1,1 @@
-This is a repo for the website github.axiomtutor.com/mathreason.
+This is a repo for the website https://axiomtutor.github.io/mathreason/.
